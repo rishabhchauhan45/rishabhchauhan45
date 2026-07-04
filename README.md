@@ -1,27 +1,223 @@
-# 💫 About Me:
-👨‍💻 B.Tech CSE Student | Learning Web Dev | 🚀 💻 MERN Stack Learner | c++ DSA | Build projects ✨ 🚀 Aspiring Software Engineer Interested Web Dev
+<div align="center">
 
+# ⚡ Hi, I'm Rishabh Chauhan
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/rishabh_chauhan.__4) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/rishabh-chauhan-6bb62b350) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rishabhchuahan1434@gmail.com) 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;MERN+Stack+Developer;Backend+Developer;C%2B%2B+%7C+DSA+Learner;Building+Scalable+Web+Applications;Always+Learning+New+Things+%F0%9F%9A%80" />
 
-# 💻 Tech Stack:
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=rishabhchauhan45&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=rishabhchauhan45&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=rishabhchauhan45&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<img src="https://komarev.com/ghpvc/?username=rishabhchauhan45&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge"/>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=rishabhchauhan45&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=rishabhchauhan45&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=rishabhchauhan45&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+# 💻 WHOAMI
+
+```bash
+> whoami
+
+Name        : Rishabh Chauhan
+Role        : Full Stack Developer
+Education   : B.Tech CSE
+Location    : India
+
+Focus:
+- MERN Stack
+- Backend Engineering
+- REST APIs
+- System Design
+- Docker
+- AWS
+
+Currently Learning:
+- Redis
+- CI/CD
+- Microservices
+- Kubernetes
+
+Goal:
+Build scalable products and become a Software Engineer 🚀
+```
+
+---
+
+# 🚀 ABOUT ME
+
+```yaml
+Name: Rishabh Chauhan
+
+Education:
+   B.Tech Computer Science Engineering
+
+Working On:
+   Full Stack Web Applications
+
+Languages:
+   JavaScript
+   C++
+   SQL
+
+Interested In:
+   Backend Development
+   Cloud Computing
+   System Design
+   Open Source
+
+Looking For:
+   Software Engineering Internship
+```
+
+---
+
+# ⚙️ TECH STACK
+
+## 💻 Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=cpp,js,html,css" />
+</p>
+
+## 🚀 Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,redux,tailwind,ejs" />
+</p>
+
+## ⚡ Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,redis" />
+</p>
+
+## ☁️ DevOps
+
+<p>
+<img src="https://skillicons.dev/icons?i=docker,aws,nginx,vercel,git,github" />
+</p>
+
+## 🛠 Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=postman,vscode,linux" />
+</p>
+
+---
+
+# 🔥 FEATURED PROJECTS
+
+| Project | Description |
+|----------|-------------|
+| 🍽 Restaurant Reservation System | Complete reservation platform with admin dashboard |
+| 📋 TaskFlow Pro | Advanced MERN Task Management System |
+| 💳 PayPal Payment Gateway | Secure PayPal API Integration |
+| 📈 Binance Futures Trading Bot | Automated Trading Bot |
+| 💬 Real Time Chat App | Socket.io Chat Application |
+
+---
+
+# 📊 GITHUB ANALYTICS
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=rishabhchauhan45&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishabhchauhan45&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=rishabhchauhan45&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 📈 CONTRIBUTION GRAPH
+
+[![Rishabh github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=rishabhchauhan45&theme=tokyo-night)](https://github.com/rishabhchauhan45)
+
+---
+
+# 🏆 GITHUB TROPHIES
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=rishabhchauhan45&theme=algolia&column=4&margin-w=10&margin-h=10"/>
+
+</p>
+
+---
+
+# ⚡ GITHUB METRICS
+
+<p align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rishabhchauhan45&theme=github_dark"/>
+
+</p>
+
+---
+
+# 💼 CURRENT STATUS
+
+```text
+███████████████████████░░░  Full Stack Development
+
+████████████████████░░░░░░  Backend Development
+
+███████████████████░░░░░░░  DSA
+
+████████████████░░░░░░░░░░  System Design
+
+███████████████░░░░░░░░░░░  Docker
+
+█████████████░░░░░░░░░░░░░  AWS
+```
+
+---
+
+# 🌐 CONNECT WITH ME
+
+<p align="center">
+
+<a href="https://linkedin.com/in/rishabh-chauhan-6bb62b350">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:rishabhchuahan1434@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail"/>
+</a>
+
+<a href="https://instagram.com/rishabh_chauhan.__4">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram"/>
+</a>
+
+</p>
+
+---
+
+# 💀 TERMINAL
+
+```bash
+PS C:\Developer> npm run life
+
+✔ Learn
+✔ Build
+✔ Debug
+✔ Deploy
+✔ Repeat
+
+Status : Coding...
+```
+
+---
+
+<div align="center">
+
+### ⚡ "Code. Build. Learn. Repeat."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00F7FF&height=140&section=footer"/>
+
+</div>

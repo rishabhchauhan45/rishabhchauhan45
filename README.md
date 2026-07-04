@@ -10,60 +10,66 @@
 
 ---
 
-# 💻 WHOAMI
+# ⚡ INITIALIZING USER PROFILE...
 
-```bash
-> whoami
-
-Name        : Rishabh Chauhan
-Role        : Full Stack Developer
-Education   : B.Tech CSE
-Location    : India
-
-Focus:
-- MERN Stack
-- Backend Engineering
-- REST APIs
-- System Design
-- Docker
-- AWS
-
-Currently Learning:
-- Redis
-- CI/CD
-- Microservices
-- Kubernetes
-
-Goal:
-Build scalable products and become a Software Engineer 🚀
+```console
+┌─────────────────────────────────────────────────────────────┐
+│                 SYSTEM INFORMATION LOADED                   │
+├─────────────────────────────────────────────────────────────┤
+│ USER        :: Rishabh Chauhan                              │
+│ ROLE        :: Full Stack Developer                         │
+│ STATUS      :: Online 🟢                                    │
+│ EDUCATION   :: B.Tech Computer Science                      │
+│ LOCATION    :: India                                        │
+│ EXPERIENCE  :: Building Modern Web Applications             │
+│ CURRENTLY   :: Open to Internship Opportunities             │
+│ MISSION     :: Build. Break. Learn. Repeat.                 │
+└─────────────────────────────────────────────────────────────┘
 ```
-
 ---
-
-# 🚀 ABOUT ME
+# 🧠 SYSTEM SCAN
 
 ```yaml
-Name: Rishabh Chauhan
+PROFILE:
+  NAME: Rishabh Chauhan
+  CODENAME: NightCoder
+  ROLE: Full Stack Developer
 
-Education:
-   B.Tech Computer Science Engineering
+STACK:
+  FRONTEND:
+    - React
+    - Redux
+    - Tailwind CSS
 
-Working On:
-   Full Stack Web Applications
+  BACKEND:
+    - Node.js
+    - Express.js
+    - MongoDB
+    - MySQL
+    - Redis
 
-Languages:
-   JavaScript
-   C++
-   SQL
+TOOLS:
+    - Docker
+    - Git
+    - GitHub
+    - AWS
+    - Postman
 
-Interested In:
-   Backend Development
-   Cloud Computing
-   System Design
-   Open Source
+CURRENT_OBJECTIVES:
+  - Build scalable backend systems
+  - Master System Design
+  - Learn Kubernetes & Cloud
+  - Contribute to Open Source
 
-Looking For:
-   Software Engineering Internship
+INTERESTS:
+  - Backend Development
+  - Distributed Systems
+  - API Design
+  - Performance Optimization
+  - DevOps
+
+LIFE_CYCLE:
+  Code → Debug → Optimize → Deploy → Repeat
 ```
 
 ---
